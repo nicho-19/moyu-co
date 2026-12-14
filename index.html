@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#74d9da">
+<title>摸鱼有限公司 · 带薪捕鱼</title>
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+<main id="office">
+ <canvas id="room" aria-hidden="true"></canvas>
+ <div id="screen">
+  <canvas id="tank" aria-label="摸鱼水族箱"></canvas>
+  <section id="home">
+   <header id="homeTop"><div class="record"><i data-icon="cup"></i>最高纪录 <b id="best">¥0</b></div>
+    <nav><button data-do="audio" aria-label="开关声音" title="开关声音"></button><button data-do="settings" aria-label="设置" title="设置"><i data-icon="gear"></i></button></nav>
+   </header>
+   <div class="brand"><img alt="摸鱼有限公司" id="logo" draggable="false"><div class="en">MOYU CO., LTD.</div></div>
+   <button id="start" class="gold" data-do="start"><i data-icon="play"></i>开始摸鱼</button>
+   <nav id="menu">
+    <button data-do="help"><i data-icon="book"></i>新手指南</button>
+    <button data-do="shop"><i data-icon="shop"></i>商店</button>
+    <button data-do="album"><i data-icon="album"></i>图鉴</button>
+    <button data-do="awards"><i data-icon="cup"></i>成就</button>
+   </nav>
+  </section>
+  <section id="play" hidden>
+   <div id="status">
+    <span class="stat" title="工位时间"><i data-icon="time"></i><b id="clock">09:00</b></span>
+    <span class="stat" title="今日摸鱼收入"><i data-icon="coin"></i><b id="income">¥0</b></span>
+    <span class="stat alert" title="老板警觉程度"><i data-icon="eye"></i><span id="meter"><i></i></span></span>
+    <span id="hearts" class="stat" title="剩余机会"></span>
+    <span id="combo" class="stat">0 连击</span>
+    <button data-do="pause" title="暂停 (Esc)" aria-label="暂停"><i data-icon="pause"></i></button>
+   </div>
+   <canvas id="excel" hidden aria-label="工作模式 财务报表"></canvas>
+   <div id="effects"></div>
+   <div id="message" hidden></div>
+   <div id="warning" role="alert" hidden></div>
+   <div id="feedback"></div>
+   <footer id="dock">
+    <div id="slots"></div>
+    <button data-do="mode" id="mode" class="gold"></button>
+    <nav id="tools"></nav>
+   </footer>
+  </section>
+  <div id="layer" hidden></div>
+ </div>
+ <div role="status" id="toast" hidden></div>
+</main>
+<script src="art.js"></script>
+<script src="office.js"></script>
+<script src="sea.js"></script>
+<script src="sound.js"></script>
+<script src="engine.js"></script>
+<script src="work.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
